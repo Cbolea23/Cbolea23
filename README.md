@@ -49,8 +49,4 @@ An offline-first coconut maturity profiling and valuation system pairing a mobil
 
 ---
 
-### 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cbolea23&show_icons=true&theme=tokyonight&hide_border=true" alt="Christian's GitHub Stats" />
-</p>
